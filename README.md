@@ -21,7 +21,7 @@ can be reviewed and reproduced.
 
 ## Professional Background
 
-- IT Support Specialist
+- IT Support Engineer
   (August 2026 – Present)
 - Computer Science and Engineering Graduate
   (September 2026)
