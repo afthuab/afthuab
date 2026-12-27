@@ -16,7 +16,7 @@ can be reviewed and reproduced.
 - Windows Security Monitoring with Event Viewer and Sysmon (in progress)
 
 ## Certifications & Professional Learning
-- Google Cybersecurity Professional Course – [View Professional Certificate on Coursera](https://coursera.org/share/d4dcbd3414f26ae5de01666282db2eb2) | [View Course Documentation](https://github.com/afthuab/google-cybersecurity-professional-certificate.git)
+- Google Cybersecurity Professional Course – [View Professional Certificate](https://coursera.org/share/d4dcbd3414f26ae5de01666282db2eb2) | [View Course Documentation](https://github.com/afthuab/google-cybersecurity-professional-certificate.git)
 - Harvard University - CS50’s Introduction to Cybersecurity [View Certificate](https://cs50.harvard.edu/certificates/e3addc8f-9b8f-4e70-b014-c8d51e369c9f)
 - Cisco Networking Academy – Introduction to Cybersecurity [View Certificate](https://www.credly.com/badges/e8b4d299-209a-4a49-b2c8-7c0f9d5a9f72/public_url)
 - MasterCard (Forage) - Mastercard Cybersecurity Job Simulation [View Certificate](https://www.theforage.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_6acb816bd7de7288b6c2dc85_1793527417472_completion_certificate.pdf)
